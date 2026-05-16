@@ -1,0 +1,19 @@
+{
+  "symbol": "XAUUSD",
+  "start_date": "2021-01-01",
+  "end_date": "2026-01-01",
+  "initial_capital": 10000.0,
+  "risk_per_trade": 1.0,
+  "snr_min_retests": 2,
+  "snr_tolerance": 0.0005,
+  "engulfing_min_size_ratio": 1.5,
+  "structure_break_threshold": 0.0002,
+  "risk_reward_target": 2.0,
+  "max_spread_points": 3.0,
+  "commission": 0.0,
+  "slippage": 0.5,
+  "lookback_swing": 50,
+  "lookback_structure": 20,
+  "volume_profile_bins": 100,
+  "volume_threshold_percentile": 80
+}
